@@ -1,1 +1,4 @@
-# Welcome to the  buena-fiesta wiki!
+# Buena Fiesta
+## Your ESN Section Assistant
+
+* [Buddy System](./Buddy-System)
