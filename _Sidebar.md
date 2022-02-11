@@ -1,4 +1,2 @@
-# User Manual
-* page
-* another
 * [Buddy System](./Buddy-System)
+* [ESNcards](./ESNcards-Management)
