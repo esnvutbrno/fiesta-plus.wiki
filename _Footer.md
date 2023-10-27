@@ -1,1 +1,1 @@
-disclaimer, copyright, 2022, ESN VUT Brno
+© 2023, ESN VUT Brno
