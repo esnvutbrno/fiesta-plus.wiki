@@ -1,3 +1,5 @@
+The frontend part of fiesta mainly depends on CSS framework [TailwindCSS](https://tailwindcss.com/).
+
 ## TailwindCSS
 
 Fiesta is using utility-first CSS framework [TailwindCSS](https://tailwindcss.com/).
