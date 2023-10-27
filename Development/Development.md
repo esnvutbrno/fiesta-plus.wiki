@@ -1,1 +1,1 @@
-See more details about [architecture](Architecture.md) and [frontend](Frontend.md) of the project.
+See more details about [architecture](Architecture) and [frontend](Frontend) of the project.
