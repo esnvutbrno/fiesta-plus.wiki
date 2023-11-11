@@ -39,18 +39,18 @@ make up
 You should see running Django:
 
 ```
-buena-fiesta-web-1          | Django version 4.2.1, using settings 'fiesta.settings'
-buena-fiesta-web-1          | Starting development server at http://0.0.0.0:8000/
+fiesta-plus-web-1          | Django version 4.2.1, using settings 'fiesta.settings'
+fiesta-plus-web-1          | Starting development server at http://0.0.0.0:8000/
 ```
 
 And webpack compiling the assets:
 
 ```
-buena-fiesta-webpack-1      | asset main.22bd896b.js 1.37 MiB [emitted] [immutable] (name: main)
-buena-fiesta-webpack-1      | asset main.22bd896b.css 316 KiB [emitted] [immutable] (name: main)
-buena-fiesta-webpack-1      | Entrypoint main 1.68 MiB = main.22bd896b.css 316 KiB main.22bd896b.js 1.37 MiB¨
+fiesta-plus-webpack-1      | asset main.22bd896b.js 1.37 MiB [emitted] [immutable] (name: main)
+fiesta-plus-webpack-1      | asset main.22bd896b.css 316 KiB [emitted] [immutable] (name: main)
+fiesta-plus-webpack-1      | Entrypoint main 1.68 MiB = main.22bd896b.css 316 KiB main.22bd896b.js 1.37 MiB¨
 ...
-buena-fiesta-webpack-1      | webpack 5.78.0 compiled successfully in 5852 ms
+fiesta-plus-webpack-1      | webpack 5.78.0 compiled successfully in 5852 ms
 ```
 
 7. Make sure domain `fiesta.test` (or your preferred domain from step 2) is pointing to localhost or device IP (use `/etc/hosts`) and `webpack.fiesta.test` to load the project styles.
