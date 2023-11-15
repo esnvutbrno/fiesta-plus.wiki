@@ -1,13 +1,13 @@
 
 ## Open 🔥
 * [#245](/esnvutbrno/fiesta-plus/issues/245) Linking OAuth2 accounts in sections space fails with redirect_uri_mismatch
-* [#229](/esnvutbrno/fiesta-plus/issues/229) Size of profile picture in tables
 * [#227](/esnvutbrno/fiesta-plus/issues/227) Iceland phone number validation
 * [#222](/esnvutbrno/fiesta-plus/issues/222) Visual bugs
 * [#198](/esnvutbrno/fiesta-plus/issues/198) Invalid Faculty/University check
 
 ## Closed ✅
 * ~~[#236](/esnvutbrno/fiesta-plus/issues/236) Table filters doesn't work for substrings~~
+* ~~[#229](/esnvutbrno/fiesta-plus/issues/229) Size of profile picture in tables~~
 * ~~[#228](/esnvutbrno/fiesta-plus/issues/228) CSRF verification fail after ESN Accounts login (Safari)~~
 * ~~[#224](/esnvutbrno/fiesta-plus/issues/224) Empty page for BS root url when international~~
 * ~~[#223](/esnvutbrno/fiesta-plus/issues/223) Perms denied from buddy system dashboard~~
