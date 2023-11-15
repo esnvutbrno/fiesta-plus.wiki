@@ -1,4 +1,3 @@
-# Issues
 
 ## Open 🔥
 * [#245](/esnvutbrno/fiesta-plus/issues/245) Linking OAuth2 accounts in sections space fails with redirect_uri_mismatch
