@@ -1,5 +1,6 @@
 
 ## Open 🔥
+* [#247](/esnvutbrno/fiesta-plus/issues/247) Overflowing dropdown in small modals
 * [#245](/esnvutbrno/fiesta-plus/issues/245) Linking OAuth2 accounts in sections space fails with redirect_uri_mismatch
 * [#227](/esnvutbrno/fiesta-plus/issues/227) Iceland phone number validation
 * [#222](/esnvutbrno/fiesta-plus/issues/222) Visual bugs
