@@ -68,4 +68,4 @@ hector.salamanca: section international
 
 ## Support & Contacts
 
-We’d love to hear some feedback from you. We have prepared a support group on Telegram to discuss and answer your questions: https://t.me/+oXT3MLBF7UwwZWU0. Don’t hesitate to join or reach out to me directly.
+We’d love to hear some feedback from you. We have prepared a support group on Telegram to discuss and answer your questions: https://t.me/+oXT3MLBF7UwwZWU0.
