@@ -8,7 +8,7 @@
 ## Account Management
 
 * [Forgotten Password](./Forgotten-Password)
-* [Edit Profile Info](./Edit-Profile-info)
+* [Profile Details](./Profile-Details)
 * [Memberships](./Memberships)
 
 ## Plugins
@@ -23,7 +23,7 @@
 
 ## Section Management
 
-* [Edit Roles](./Edit-Roles)
+* [Roles in Section](./ROles-Section)
 * [Section Set Up](./Section-Set-Up)
 
 ## Support
