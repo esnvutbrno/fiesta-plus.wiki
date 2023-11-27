@@ -2,7 +2,7 @@
 
 ## Login
 
-* [Create Account](./Create-Account)
+* [Sign Up](./Sign-Up)
 * [ESN Accounts](./ESN-Accounts)
 
 ## Account Management
