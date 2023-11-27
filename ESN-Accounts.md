@@ -1,3 +1,3 @@
 # What are ESN Accounts?
-# How to use ESN Accounts with Fiesta+?
+# How to use Fiesta+ with ESN Accounts?
 # Connection of Fiesta+ & ESN Accounts
