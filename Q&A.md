@@ -1,5 +1,5 @@
 # What does mean Q&A?
-In this section, the most frequently asked questions and their answers (Q&A) are listed. In case of confusion, do not hesitate to contact the [Support Team] (Support-Team)
+In this section, the most frequently asked questions and their answers (Q&A) are listed. In case of confusion, do not hesitate to contact the [Support Team](Support-Team)
 
 # List of Q&A
 
