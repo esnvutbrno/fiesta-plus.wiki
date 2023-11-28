@@ -1,11 +1,6 @@
-# What can you set up your section?
-Within the section, it is possible to set which information is required to be filled in for all profiles and which is optional. This voluntary setting can be done by any admin of the given section. Specifically, this is the following information:
-* University
-* Faculty
-* Nationality
-* Gender
-* Telephone number
-* Hobbies
-* Profile picture 
-
-It is also possible to set whether the given section automatically approves requests from foreign students.
+# In the _ESN section_ part of Fiesta+, it is possible to:
+## Set up Plugins
+Plugins represent the possibility of customizing Fiesta+ in peace to the needs of your section. More detailed info [here](New-To-Plugins)
+## View statistics
+## Manage the section of the university
+## Browse the list of mebers & internationals
