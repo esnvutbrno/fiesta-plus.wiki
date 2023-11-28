@@ -5,7 +5,8 @@ To _log in_ to Fiesta+ using ESN Accounts, just press the ESN Accounts button on
 * photo
 * memberships
 * role in the section
-* contacts
+* contacts 
+
 and logging in this way will be set as default. Logging in to Fiesta+ by entering data (on the home page) will be possible after changing the password.
 # Connection of Fiesta+ & ESN Accounts
 ESN accounts are used only as a way to establish an account, or for logging in on Fiesta+. Changes made on Fiesta+ (change of password, personal information, contact info ...) are not transferred back to ESN Accounts.
