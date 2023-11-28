@@ -7,7 +7,7 @@
 
 ## Account Management
 
-* [Forgotten Password](./Forgotten-Password)
+* [Lost Password](./Forgotten-Password)
 * [Profile Details](./Profile-Details)
 * [Memberships](./Memberships)
 
