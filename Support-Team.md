@@ -4,4 +4,4 @@ The Support Team includes Fiesta+ developers and administrators who are here for
 The Support Team works on the Telegram platform, you can contact them using the _Support_ button at the bottom of the screen. 
 
 > [!TIP]
-> Before contacting us, also try the **Q&A** section of the documentation, where you can find answers to the most common questions even faster
+> Before contacting us, also try the [**Q&A**](Q&A) section of the documentation, where you can find answers to the most common questions even faster
