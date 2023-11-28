@@ -4,5 +4,6 @@ Plugins represent the interactive possibility of setting up Fiesta+ exactly acco
 * ESNcard
 * Pick Up system 
 * and others 
+
 are created in such a way that they can be turned on and off as needed for the given section.
 # How to set up them?
