@@ -3,3 +3,6 @@ If you forget your password, Fiesta+ offers a simple and safe recovery method. A
 
 > [!TIP]
 > You can use any verified address associated with your Fiesta+ account.
+
+> [!WARNING]
+> The renewal email sent is valid for 1 day
