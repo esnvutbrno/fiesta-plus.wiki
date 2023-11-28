@@ -10,5 +10,5 @@ To _log in_ to Fiesta+ using ESN Accounts, just press the _ESN Accounts button_ 
 * Email as verified (since ESN Accounts are trustworthy source)
 
 Fiesta+ account created this way doesn't have any password -> you can log in only through ESN Accounts. Logging in to Fiesta+ by entering data (on the home page) will be possible after changing the password.
-# Connection of Fiesta+ & ESN Accounts
-ESN Accounts are used only as a way to establish an account, or for logging in on Fiesta+. Changes made on Fiesta+ (change of password, personal information, contact info ...) are not transferred back to ESN Accounts.
+#  Your ESN Accounts are untouched by Fiesta+
+ESN Accounts are used only as a way to establish an account, or for logging in on Fiesta+. Changes made on Fiesta+ (change of password, personal information, contact info ...) are not transferred back to ESN Accounts (same goes for log in through Facebook/Google).
