@@ -18,10 +18,12 @@
 * [Buddy System](./Buddy-System)
 * [Pickup System](./Pickup-System)
 * [ESN Section](./ESN-Section)
-* [ESNcards](./ESNcards-Management)
 * [Development](./Development)
 
-<!--  * [Events](./Events) -->
+<!--  
+* [ESNcards](./ESNcards-Management)
+* [Events](./Events)
+-->
 
 ## Section Management
 
