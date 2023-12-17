@@ -8,22 +8,24 @@
 ## Account Management
 
 * [Lost Password](./Forgotten-Password)
-* [Profile Details](./Profile-Details)
 * [Memberships](./Memberships)
+
+<!-- * [Profile Details](./Profile-Details) -->
 
 ## Plugins
 
 * [New to Plugins](./New-To-Plugins)
 * [Buddy System](./Buddy-System)
 * [Pickup System](./Pickup-System)
-* [Events](./Events)
 * [ESN Section](./ESN-Section)
 * [ESNcards](./ESNcards-Management)
 * [Development](./Development)
 
+<!--  * [Events](./Events) -->
+
 ## Section Management
 
-* [Roles in Section](./ROles-Section)
+* [Roles in Section](./Roles-Section)
 * [Section Set Up](./Section-Set-Up)
 
 ## Support
