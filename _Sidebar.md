@@ -25,8 +25,10 @@
 
 ## Section Management
 
-* [Roles in Section](./Roles-Section)
 * [Section Set Up](./Section-Set-Up)
+
+
+<!-- * [Roles in Section](./Roles-Section) -->
 
 ## Support
 * [Q&A](./Q&A)
