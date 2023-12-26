@@ -4,4 +4,4 @@ In case of interest, a foreign student can request help on arrival in the Erasmu
 Every member of the section sees active requests that he can accept. In addition, section admins can create requests from any member. The PickUp page in the top list is useful for this. Is it also possible to manage all requests?
 
 > [!WARNING]
-> Matched pickup can only be undone by the admin of the section.
+> Matched PickUp can only be undone by the admin of the section.
