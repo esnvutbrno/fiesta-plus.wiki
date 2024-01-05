@@ -1,7 +1,4 @@
 ![Welcome to Fiesta+ wiki!](./assets/og.png)
-<center>
-
-> Welcome to the New, even better Fiesta, **Fiesta+** 
 
 Fiesta+ represents a new version of the popular Fiesta web application available to all ESN sections for free.
 
