@@ -4,8 +4,6 @@
 
 * [Sign Up](./Sign-Up)
 * [ESN Accounts](./ESN-Accounts)
-* [New to Fiesta+](./New-Fiesta+)
-
 
 ## Account Management
 
