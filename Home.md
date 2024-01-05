@@ -7,7 +7,7 @@ Fiesta+ represents a new version of the popular Fiesta web application available
 
 # What is new?
 
-In Fiesta+, we kept the original functionality of the previous version and added several others. Currently, it is possible to manage Buddy requests & Pickups, file complaints about ESNcards, manage lists, and create statistics for international students and members of the given section through the application.
+In Fiesta+, we kept the original functionality of the previous version and added several others. Currently, it is possible to manage Buddy requests & Pickups, submit a request for ESNcards, manage lists, and create statistics for international students and members of the given section through the application.
 
 # What will be?
 
