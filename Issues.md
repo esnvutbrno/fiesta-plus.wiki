@@ -1,6 +1,5 @@
 
 ## Open 🔥
-* [#251](/esnvutbrno/fiesta-plus/issues/251) Emailing solution
 * [#247](/esnvutbrno/fiesta-plus/issues/247) Overflowing dropdown in small modals
 * [#245](/esnvutbrno/fiesta-plus/issues/245) Linking OAuth2 accounts in sections space fails with redirect_uri_mismatch
 * [#227](/esnvutbrno/fiesta-plus/issues/227) Iceland phone number validation
@@ -9,6 +8,7 @@
 
 ## Closed ✅
 * ~~[#252](/esnvutbrno/fiesta-plus/issues/252) Social networks contacts~~
+* ~~[#251](/esnvutbrno/fiesta-plus/issues/251) Emailing solution~~
 * ~~[#236](/esnvutbrno/fiesta-plus/issues/236) Table filters doesn't work for substrings~~
 * ~~[#229](/esnvutbrno/fiesta-plus/issues/229) Size of profile picture in tables~~
 * ~~[#228](/esnvutbrno/fiesta-plus/issues/228) CSRF verification fail after ESN Accounts login (Safari)~~
