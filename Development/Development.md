@@ -21,9 +21,10 @@ If you want to run fiesta on other domain than `fiesta.test`, adjust the `ROOT_D
 make dc cmd="run webpack yarn"
 ```
 
-4. Run database migrations:
+4. Run database migrations and createcachetable:
 ```shell
 make migrate
+make da cmd=createcachetable
 ```
 
 5. Prepare admin account
